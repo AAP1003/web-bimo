@@ -78,7 +78,7 @@ export const Experience: React.FC<ExperienceProps> = ({ lang }) => {
               className="bg-white dark:bg-neutral-900 border border-neutral-200/90 dark:border-neutral-800 rounded-3xl p-6 sm:p-8 shadow-xs"
             >
               {item.image && (
-                <div className="mb-6 aspect-[16/7] overflow-hidden rounded-2xl border border-neutral-200/80 dark:border-neutral-800">
+                <div className="relative mb-6 aspect-[16/7] overflow-hidden rounded-2xl border border-neutral-200/80 dark:border-neutral-800">
                   <Image
                     src={item.image}
                     alt={item.role[lang]}

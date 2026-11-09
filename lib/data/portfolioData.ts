@@ -373,7 +373,6 @@ export const EXPERIENCES_DATA: ExperienceItem[] = [
   },
   {
     id: 'dpm-summer-festival',
-    image: PROJECT_DPM_DIVISION_IMAGE,
     role: {
       id: 'Bazaar Head (Ketua Divisi Bazaar & Komersial)',
       en: 'Bazaar Head (Commercial & Vendor Division)',
