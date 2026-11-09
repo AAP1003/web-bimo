@@ -7,8 +7,8 @@ import {
 } from '@/lib/types/portfolio';
 
 // Portfolio photos supplied by Bimo
-export const AVATAR_IMAGE = '/images/bimo-portrait.png';
-export const PROJECT_BPJS_IMAGE = '/images/bimo-dpm-profile.png';
+export const AVATAR_IMAGE = '/images/bimo_profile_avatar_1793953315007.jpg';
+export const PROJECT_BPJS_IMAGE = '/images/project_bpjs.jpg';
 export const PROJECT_BAZAAR_IMAGE = '/images/green-jobs.png';
 export const PROJECT_RESEARCH_IMAGE = '/images/comparative-study.png';
 export const PROJECT_BNSP_IMAGE = '/images/dpm-all-members.png';
