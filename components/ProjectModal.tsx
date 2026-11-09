@@ -89,6 +89,24 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
               </span>
             </div>
           </div>
+          {project.gallery && project.gallery.length > 0 && (
+            <div className="grid grid-cols-3 gap-2">
+              {project.gallery.map((image, index) => (
+                <div
+                  key={image}
+                  className="relative aspect-[4/3] overflow-hidden rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-100 dark:bg-neutral-800"
+                >
+                  <Image
+                    src={image}
+                    alt={`${project.title[lang]} - foto ${index + 2}`}
+                    fill
+                    sizes="(min-width: 768px) 240px, 33vw"
+                    className="object-cover"
+                  />
+                </div>
+              ))}
+            </div>
+          )}
 
           {/* Title & Organization */}
           <div>

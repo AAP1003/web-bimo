@@ -17,6 +17,7 @@ export interface Project {
   organization: string;
   period: string;
   image: string;
+  gallery?: string[];
   summary: {
     id: string;
     en: string;
@@ -39,6 +40,7 @@ export interface Project {
 
 export interface ExperienceItem {
   id: string;
+  image?: string;
   role: { id: string; en: string };
   organization: string;
   location: string;

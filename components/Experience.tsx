@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { GraduationCap, Calendar, MapPin, CheckCircle2 } from 'lucide-react';
 import { Language } from '@/lib/types/portfolio';
 import { EXPERIENCES_DATA, EDUCATION_DATA } from '@/lib/data/portfolioData';
@@ -76,6 +77,18 @@ export const Experience: React.FC<ExperienceProps> = ({ lang }) => {
               key={item.id}
               className="bg-white dark:bg-neutral-900 border border-neutral-200/90 dark:border-neutral-800 rounded-3xl p-6 sm:p-8 shadow-xs"
             >
+              {item.image && (
+                <div className="mb-6 aspect-[16/7] overflow-hidden rounded-2xl border border-neutral-200/80 dark:border-neutral-800">
+                  <Image
+                    src={item.image}
+                    alt={item.role[lang]}
+                    fill
+                    sizes="(min-width: 768px) 768px, 100vw"
+                    className="object-cover"
+                    loading="lazy"
+                  />
+                </div>
+              )}
               <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 pb-4 border-b border-neutral-100 dark:border-neutral-800">
                 <div>
                   <div className="flex items-center gap-2">

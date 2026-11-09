@@ -6,12 +6,18 @@ import {
   SkillCategory,
 } from '@/lib/types/portfolio';
 
-// Generated photo assets
-export const AVATAR_IMAGE = '/images/bimo_profile_avatar_1793953315007.jpg';
-export const PROJECT_BPJS_IMAGE = '/images/project_bpjs.jpg';
-export const PROJECT_BAZAAR_IMAGE = '/images/project_bazaar_event_1793953316104.jpg';
-export const PROJECT_RESEARCH_IMAGE = '/images/project_market_research_1793953316410.jpg';
-export const PROJECT_BNSP_IMAGE = '/images/project_bazaar_event_1793953316104.jpg';
+// Portfolio photos supplied by Bimo
+export const AVATAR_IMAGE = '/images/bimo-portrait.png';
+export const PROJECT_BPJS_IMAGE = '/images/bimo-dpm-profile.png';
+export const PROJECT_BAZAAR_IMAGE = '/images/green-jobs.png';
+export const PROJECT_RESEARCH_IMAGE = '/images/comparative-study.png';
+export const PROJECT_BNSP_IMAGE = '/images/dpm-all-members.png';
+export const PROJECT_DPM_COVER_IMAGE = '/images/dpm-commission-cover.png';
+export const PROJECT_DPM_DIVISION_IMAGE = '/images/dpm-division.png';
+export const PROJECT_DPM_VOTING_IMAGE = '/images/dpm-voting-committee.png';
+export const PROJECT_DPM_CAMPUS_LIFE_IMAGE = '/images/campus-life.png';
+export const PROJECT_DPM_INDEPENDENCE_IMAGE = '/images/independence-day.png';
+export const PROJECT_DPM_ALL_MEMBERS_IMAGE = '/images/dpm-all-members.png';
 
 
 // User verified documents
@@ -79,6 +85,14 @@ export const PROJECTS_DATA: Project[] = [
     organization: 'BPJS Ketenagakerjaan',
     period: 'Maret 2025 - Agustus 2025',
     image: PROJECT_BPJS_IMAGE,
+    gallery: [
+      PROJECT_DPM_COVER_IMAGE,
+      PROJECT_DPM_DIVISION_IMAGE,
+      PROJECT_DPM_VOTING_IMAGE,
+      PROJECT_DPM_CAMPUS_LIFE_IMAGE,
+      PROJECT_DPM_INDEPENDENCE_IMAGE,
+      PROJECT_DPM_ALL_MEMBERS_IMAGE,
+    ],
     summary: {
       id: 'Mengelola rekapitulasi data kepesertaan, monitoring status pembayaran iuran perusahaan binaan, dan digitalisasi pengiriman surat pengingat (reminder letters) untuk mendorong kepatuhan dan pencapaian target penerimaan cabang.',
       en: 'Administered membership data recapitulation, monitored contribution payment statuses of corporate partners, and managed digital reminder communications to drive enterprise compliance and branch collection targets.',
@@ -239,7 +253,7 @@ export const PROJECTS_DATA: Project[] = [
     },
     organization: 'FEB Universitas Esa Unggul',
     period: 'Maret 2024',
-    image: PROJECT_BAZAAR_IMAGE,
+    image: PROJECT_DPM_VOTING_IMAGE,
     summary: {
       id: 'Bertanggung jawab sebagai Equipment Head dalam penyediaan seluruh aset logistik, armada distribusi paket sembako, dan perlengkapan panggung bagi kegiatan bakti sosial kemasyarakatan.',
       en: 'Served as Equipment Head responsible for logistical asset mobilization, vehicle routing for community food aid packages, and technical staging setup for faculty community outreach.',
@@ -359,6 +373,7 @@ export const EXPERIENCES_DATA: ExperienceItem[] = [
   },
   {
     id: 'dpm-summer-festival',
+    image: PROJECT_DPM_DIVISION_IMAGE,
     role: {
       id: 'Bazaar Head (Ketua Divisi Bazaar & Komersial)',
       en: 'Bazaar Head (Commercial & Vendor Division)',
@@ -386,6 +401,7 @@ export const EXPERIENCES_DATA: ExperienceItem[] = [
   },
   {
     id: 'charity-equipment-head',
+    image: PROJECT_DPM_INDEPENDENCE_IMAGE,
     role: {
       id: 'Equipment Head (Ketua Divisi Perlengkapan)',
       en: 'Equipment & Logistics Head',
@@ -406,6 +422,91 @@ export const EXPERIENCES_DATA: ExperienceItem[] = [
       ],
     },
     skills: ['Logistics Management', 'Asset Auditing', 'Procurement', 'Team Coordination'],
+  },
+  {
+    id: 'dpm-joint-consultation',
+    image: '/images/joint-consultation.png',
+    role: {
+      id: 'Equipment Coordinator — Early and Late Joint Consultation',
+      en: 'Equipment Coordinator — Early and Late Joint Consultation',
+    },
+    organization: 'Dewan Perwakilan Mahasiswa FEB UEU',
+    location: 'Jakarta, Indonesia',
+    period: 'Juli 2024',
+    type: 'Student Organization',
+    bulletPoints: {
+      id: ['Mengkoordinasikan kesiapan perlengkapan dan kebutuhan teknis untuk rangkaian joint consultation awal dan akhir.'],
+      en: ['Coordinated equipment readiness and technical requirements for the early and late joint consultation sessions.'],
+    },
+    skills: ['Equipment Coordination', 'Event Operations', 'Team Coordination'],
+  },
+  {
+    id: 'dpm-campus-life-supervisor',
+    image: PROJECT_DPM_CAMPUS_LIFE_IMAGE,
+    role: {
+      id: 'Supervisor — Campus Life Introduction Event for New Students',
+      en: 'Supervisor — Campus Life Introduction Event for New Students',
+    },
+    organization: 'Dewan Perwakilan Mahasiswa FEB UEU',
+    location: 'Jakarta, Indonesia',
+    period: 'September 2024',
+    type: 'Student Organization',
+    bulletPoints: {
+      id: ['Mengawasi pelaksanaan kegiatan pengenalan kehidupan kampus dan koordinasi panitia selama acara berlangsung.'],
+      en: ['Supervised the campus life introduction event and coordinated committee execution throughout the program.'],
+    },
+    skills: ['Event Supervision', 'Committee Coordination', 'Student Engagement'],
+  },
+  {
+    id: 'dpm-comparative-study',
+    image: PROJECT_RESEARCH_IMAGE,
+    role: {
+      id: 'Chief Executive — Comparative Study',
+      en: 'Chief Executive — Comparative Study',
+    },
+    organization: 'Dewan Perwakilan Mahasiswa FEB UEU',
+    location: 'Jakarta, Indonesia',
+    period: 'Oktober 2024',
+    type: 'Student Organization',
+    bulletPoints: {
+      id: ['Memimpin pelaksanaan comparative study antara Universitas Esa Unggul dan Telkom University.'],
+      en: ['Led the comparative study program between Universitas Esa Unggul and Telkom University.'],
+    },
+    skills: ['Program Leadership', 'Stakeholder Coordination', 'Event Planning'],
+  },
+  {
+    id: 'dpm-green-jobs',
+    image: PROJECT_BAZAAR_IMAGE,
+    role: {
+      id: 'Organizing Committee — Seminar Green Jobs',
+      en: 'Organizing Committee — Green Jobs Seminar',
+    },
+    organization: 'Dewan Perwakilan Mahasiswa FEB UEU',
+    location: 'Jakarta, Indonesia',
+    period: 'Desember 2024',
+    type: 'Student Organization',
+    bulletPoints: {
+      id: ['Berperan dalam persiapan dan pelaksanaan seminar Green Jobs tentang peluang kerja di era transisi energi.'],
+      en: ['Supported the preparation and delivery of the Green Jobs seminar on career opportunities during the energy transition.'],
+    },
+    skills: ['Event Organizing', 'Committee Operations', 'Public Event Support'],
+  },
+  {
+    id: 'dpm-voting-committee',
+    image: PROJECT_DPM_VOTING_IMAGE,
+    role: {
+      id: 'Voting Committee — General Election',
+      en: 'Voting Committee — General Election',
+    },
+    organization: 'Dewan Perwakilan Mahasiswa FEB UEU',
+    location: 'Jakarta, Indonesia',
+    period: 'Desember 2024',
+    type: 'Student Organization',
+    bulletPoints: {
+      id: ['Mendukung proses pemungutan suara dalam pemilihan umum seluruh organisasi mahasiswa Fakultas Ekonomi dan Bisnis.'],
+      en: ['Supported the voting process for the general election of student organizations within the Faculty of Economics and Business.'],
+    },
+    skills: ['Voting Operations', 'Administration', 'Process Compliance'],
   },
 ];
 
